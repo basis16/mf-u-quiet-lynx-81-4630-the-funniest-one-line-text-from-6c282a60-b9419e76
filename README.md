@@ -8,11 +8,21 @@
 
 One line of text a cat would send its human at 3 a.m.: the nightly inspection is complete, the house is safe, the plant has been found guilty, and the human is now required to come witness the cat ignoring the breakfast it just demanded.
 
-The entry line (115 characters):
+## The entry
+
+The entry line (115 characters, inside the 1–120 gate; the lowercase "i"
+is deliberate — it is a text message, after all):
 
 > 3 a.m. inspection done: house is safe, plant is guilty, now come witness me ignoring the breakfast i just demanded.
 
 ## Run it
+
+```sh
+python3 main.py
+```
+
+This writes the line to `/output/entry.txt`. For a local test, point the
+output elsewhere:
 
 ```sh
 MAKEFUN_OUTPUT_DIR=/tmp/out python3 main.py && cat /tmp/out/entry.txt
